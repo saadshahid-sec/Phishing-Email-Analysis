@@ -20,7 +20,7 @@ The email was translated into English to make its contents easier to understand 
 
 Want to explore the investigation and findings?
 
-[View or Download the Investigation Report](report/investigation-report.pdf)
+[View or Download the Investigation Report](./Phishing%20Email%20Investigation%20Report.pdf)
 
 ## Tools Used
 
